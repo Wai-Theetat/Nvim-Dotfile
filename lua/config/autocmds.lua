@@ -1,0 +1,1 @@
+-- Global autocommands (non-plugin specific)
