@@ -38,6 +38,20 @@ return {
         cmd = { "clangd", "--background-index", "--clang-tidy" },
       })
 
+      -- Rust LSP: full Cargo workspace analysis & clippy checks
+      vim.lsp.config("rust_analyzer", {
+        settings = {
+          ["rust-analyzer"] = {
+            cargo = {
+              allFeatures = true,
+            },
+            check = {
+              command = "clippy",
+            },
+          },
+        },
+      })
+
       require("mason").setup()
       require("mason-lspconfig").setup({
         -- Install more servers interactively with :Mason, or uncomment below once
@@ -45,9 +59,9 @@ return {
         ensure_installed = {
           "lua_ls",          -- Lua
           "clangd",          -- C / C++
+          "rust_analyzer",   -- Rust
           -- "omnisharp",     -- C#
           -- "pyright",       -- Python (requires npm)
-          -- "rust_analyzer", -- Rust
           -- "gopls",         -- Go (requires go)
           -- "jdtls",         -- Java (requires java)
           -- "jsonls",        -- JSON (requires npm)

@@ -2,7 +2,7 @@
 -- Leader remains Space (set in lua/config/options.lua)
 
 -- Save file with Ctrl+s (Normal & Insert modes)
-vim.keymap.set({ "n", "i" }, "<C-s>", "<cmd>w<cr>", { silent = true, desc = "Save file" })
+-- vim.keymap.set({ "n", "i" }, "<C-s>", "<cmd>w<cr>", { silent = true, desc = "Save file" })
 
 -- Window navigation with Ctrl+h/j/k/l (replaces default Ctrl+w prefix)
 vim.keymap.set("n", "<C-h>", "<cmd>wincmd h<cr>", { silent = true, desc = "Move to left window" })

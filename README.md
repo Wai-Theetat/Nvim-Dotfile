@@ -20,6 +20,7 @@ Modular Neovim (`0.11+`) setup with **Gruvbox Dark Hard** transparency (matching
     │   └── lazy.lua                # lazy.nvim bootstrap + recursive plugin auto-loader
     └── plugins/                    # Auto-discovered plugin specs by category
         ├── editor/
+        │   ├── autopairs.lua       # nvim-autopairs (auto-closing (), [], {}, quotes)
         │   └── treesitter.lua      # nvim-treesitter syntax highlighting
         ├── lsp/
         │   ├── completion.lua      # blink.cmp (manual Ctrl+Space suggestions)
@@ -142,9 +143,9 @@ Completion **never auto-opens while typing** — press `Ctrl+Space` when you wan
 `lua`, `vim`, `vimdoc`, `markdown`, `markdown_inline`, `c`, `cpp`, `c_sharp`, `python`, `rust`, `go`, `java`, `json`, `yaml` (configured in `lua/plugins/editor/treesitter.lua`).
 
 ### Language Servers (LSP)
-- **Installed & auto-enabled:** `lua_ls` (Lua), `clangd` (C / C++ with `--background-index`)
+- **Installed & auto-enabled:** `lua_ls` (Lua), `clangd` (C / C++ with `--background-index`), `rust_analyzer` (Rust with Cargo + Clippy)
 - **Install more via `:Mason`** (or uncomment in `lua/plugins/lsp/lsp.lua`):
-  - Ready now: `rust-analyzer` (Rust), `jdtls` (Java), `omnisharp` (C#)
+  - Ready now: `jdtls` (Java), `omnisharp` (C#)
   - Requires toolchain: `pyright`, `json-lsp`, `yaml-language-server` (`npm`); `gopls` (`go`)
 
 ### Adding New Plugins

@@ -5,10 +5,13 @@ vim.g.mapleader = " "
 vim.opt.number = true
 vim.opt.relativenumber = true
 
--- Tabs & Indentation
+-- Tabs & Indentation (real Tab characters displayed at 4 spaces wide)
 vim.opt.tabstop = 4
 vim.opt.shiftwidth = 4
-vim.opt.expandtab = true
+vim.opt.softtabstop = 0
+vim.opt.expandtab = false
+vim.g.python_recommended_style = 0
+vim.g.rust_recommended_style = 0
 
 -- Search
 vim.opt.ignorecase = true
